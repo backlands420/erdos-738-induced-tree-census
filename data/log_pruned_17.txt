@@ -1,0 +1,8 @@
+tree 0 with 7 vertices
+generated 4641789  not-3-colourable 0  cpu 1678.4
+tree 0 with 7 vertices
+generated 5126146  not-3-colourable 0  cpu 2087.3
+tree 0 with 7 vertices
+generated 4535018  not-3-colourable 0  cpu 2103.4
+tree 1 with 6 vertices
+generated 1847694  not-3-colourable 0  cpu 1333.4
